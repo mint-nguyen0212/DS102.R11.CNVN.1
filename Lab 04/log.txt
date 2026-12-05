@@ -1,0 +1,26 @@
+PS D:\Studying\UIT - Năm 3\Học kì 1\DS102 - Học máy thống kê\Thực hành\Lab thực hành\Lab 04> python lab/bai04.py
+Epoch 01/20
+Epoch 02/20
+Epoch 03/20
+Epoch 04/20
+Epoch 05/20
+Epoch 06/20
+Epoch 07/20
+Epoch 08/20
+Epoch 09/20
+Epoch 10/20
+Epoch 11/20
+Epoch 12/20
+Epoch 13/20
+Epoch 14/20
+Epoch 15/20
+Epoch 16/20
+Epoch 17/20
+Epoch 18/20
+Epoch 19/20
+Epoch 20/20
+
+Model                                      |    Prec |  Recall |      F1 |     Acc |  Time (s)
+------------------------------------------------------------------------------------------------
+NumPy Soft-Margin SVM (SGD)                |  0.7885 |  0.9179 |  0.8483 |  0.7949 |     76.22
+sklearn SGDClassifier (Averaged Hinge)     |  0.8456 |  0.9128 |  0.8779 |  0.8413 |    192.63
